@@ -50,6 +50,7 @@
 | [korniychuk/treadmill-bluetooth-macos](https://github.com/korniychuk/treadmill-bluetooth-macos) | Yesoul 跑步机，macOS BLE 守护进程 | 后台常驻 + 实时数据 + 步数目标 |
 | [marcuspuchalla/trot](https://github.com/marcuspuchalla/trot) | LifeSpan / FTMS，多平台单文件程序 | 按「驱动」拆协议层（一型号一驱动），自留本地 API + 诊断导出，README 里有 Design rules |
 | [Duinrahaic/FitOSC](https://github.com/Duinrahaic/FitOSC) | 走步机 / 跑步机，VRChat 化身驱动 | 驱动预览版 + 征集实测的流程，值得借鉴怎么收集跨型号验证结果 |
+| [alisenn/stridefree](https://github.com/alisenn/stridefree) | 蓝牙跑步机，Flutter 多端（iOS / Android / Web / 桌面） | **FTMS 与厂商私有 FitShow 双协议并存**的处理思路，以及无需硬件的浏览器 Demo 模式——先跑通连接与数据链路，再上真机 |
 
 如果上面某个项目直接适配你的机器，优先用现成的，不必自己重写。
 
