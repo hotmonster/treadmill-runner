@@ -51,6 +51,7 @@
 | [marcuspuchalla/trot](https://github.com/marcuspuchalla/trot) | LifeSpan / FTMS，多平台单文件程序 | 按「驱动」拆协议层（一型号一驱动），自留本地 API + 诊断导出，README 里有 Design rules |
 | [Duinrahaic/FitOSC](https://github.com/Duinrahaic/FitOSC) | 走步机 / 跑步机，VRChat 化身驱动 | 驱动预览版 + 征集实测的流程，值得借鉴怎么收集跨型号验证结果 |
 | [alisenn/stridefree](https://github.com/alisenn/stridefree) | 蓝牙跑步机，Flutter 多端（iOS / Android / Web / 桌面） | **FTMS 与厂商私有 FitShow 双协议并存**的处理思路，以及无需硬件的浏览器 Demo 模式——先跑通连接与数据链路，再上真机 |
+| [cagnulein/qdomyos-zwift](https://github.com/cagnulein/qdomyos-zwift) | 跑步机 / 动感单车 / 椭圆机 / 划船机，把器械数据桥接到 Zwift 等订阅课程 | 用「**按器械类型分列的 feature matrix**」表达支持范围，比清单式的「支持 XX 款」更不容易被误读；FAQ 按故障分层的写法也值得照抄，另有「与厂商/订阅服务无关联」的免责声明措辞 |
 
 如果上面某个项目直接适配你的机器，优先用现成的，不必自己重写。
 
